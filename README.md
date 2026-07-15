@@ -21,7 +21,6 @@ A simple **YouTube Clone** built using **HTML** and **CSS**. This is **my first 
 * Flexbox
 * CSS Grid
 * Google Fonts
-* Font Awesome (optional)
 
 ## 📚 What I Learned
 
